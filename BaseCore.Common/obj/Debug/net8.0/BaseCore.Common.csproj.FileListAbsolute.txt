@@ -1,0 +1,12 @@
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\bin\Debug\net8.0\BaseCore.Common.deps.json
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\bin\Debug\net8.0\BaseCore.Common.dll
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\bin\Debug\net8.0\BaseCore.Common.pdb
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\BaseCore.Common.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\BaseCore.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\BaseCore.Common.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\BaseCore.Common.AssemblyInfo.cs
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\BaseCore.Common.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\BaseCore.Common.dll
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\refint\BaseCore.Common.dll
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\BaseCore.Common.pdb
+C:\Users\admin\Downloads\New folder\backend\BaseCore\BaseCore.Common\obj\Debug\net8.0\ref\BaseCore.Common.dll

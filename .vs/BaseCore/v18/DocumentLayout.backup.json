@@ -1,0 +1,505 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\controllers\\user\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\controllers\\user\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\controllers\\user\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\controllers\\user\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\controllers\\user\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\controllers\\user\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\controllers\\user\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\controllers\\user\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\controllers\\user\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\controllers\\user\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\controllers\\user\\bannercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\controllers\\user\\bannercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.repository\\flowercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|solutionrelative:basecore.repository\\flowercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.repository\\efcore\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|solutionrelative:basecore.repository\\efcore\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.repository\\efcore\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|solutionrelative:basecore.repository\\efcore\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.repository\\efcore\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|solutionrelative:basecore.repository\\efcore\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.repository\\efcore\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|solutionrelative:basecore.repository\\efcore\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8514CBD2-CCA4-46FC-8CD3-93A16E5F2F0A}|BaseCore.Libs\\BaseCore.Libs.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.libs\\utils\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8514CBD2-CCA4-46FC-8CD3-93A16E5F2F0A}|BaseCore.Libs\\BaseCore.Libs.csproj|solutionrelative:basecore.libs\\utils\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8514CBD2-CCA4-46FC-8CD3-93A16E5F2F0A}|BaseCore.Libs\\BaseCore.Libs.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.libs\\utils\\linqextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8514CBD2-CCA4-46FC-8CD3-93A16E5F2F0A}|BaseCore.Libs\\BaseCore.Libs.csproj|solutionrelative:basecore.libs\\utils\\linqextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8514CBD2-CCA4-46FC-8CD3-93A16E5F2F0A}|BaseCore.Libs\\BaseCore.Libs.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.libs\\utils\\enumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8514CBD2-CCA4-46FC-8CD3-93A16E5F2F0A}|BaseCore.Libs\\BaseCore.Libs.csproj|solutionrelative:basecore.libs\\utils\\enumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.repository\\mysqldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C747753-99CA-4281-BE7D-1711BA222237}|BaseCore.Repository\\BaseCore.Repository.csproj|solutionrelative:basecore.repository\\mysqldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA5D057-E608-4A17-B58B-FABEADC300D9}|BaseCore.AuthService\\BaseCore.AuthService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDA5D057-E608-4A17-B58B-FABEADC300D9}|BaseCore.AuthService\\BaseCore.AuthService.csproj|solutionrelative:basecore.authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA5D057-E608-4A17-B58B-FABEADC300D9}|BaseCore.AuthService\\BaseCore.AuthService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA5D057-E608-4A17-B58B-FABEADC300D9}|BaseCore.AuthService\\BaseCore.AuthService.csproj|solutionrelative:basecore.authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|solutionrelative:basecore.apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|solutionrelative:basecore.apigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|solutionrelative:basecore.apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|solutionrelative:basecore.apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apigateway\\basecore.apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3934463F-480E-4BE1-8796-E79F458CAEE7}|BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj|solutionrelative:basecore.apigateway\\basecore.apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.apiservice\\controllers\\admin\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C2D3E4-F5A6-7890-BCDE-F12345678901}|BaseCore.APIService\\BaseCore.APIService.csproj|solutionrelative:basecore.apiservice\\controllers\\admin\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA5D057-E608-4A17-B58B-FABEADC300D9}|BaseCore.AuthService\\BaseCore.AuthService.csproj|c:\\users\\admin\\downloads\\new folder\\backend\\basecore\\basecore.authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA5D057-E608-4A17-B58B-FABEADC300D9}|BaseCore.AuthService\\BaseCore.AuthService.csproj|solutionrelative:basecore.authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReviewController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\ReviewController.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Controllers\\User\\ReviewController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\ReviewController.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Controllers\\User\\ReviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T02:59:48.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\ProductController.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Controllers\\User\\ProductController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\ProductController.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Controllers\\User\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T02:59:47.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\OrderController.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Controllers\\User\\OrderController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\OrderController.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Controllers\\User\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T02:59:45.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\ContactController.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Controllers\\User\\ContactController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\ContactController.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Controllers\\User\\ContactController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T02:59:42.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BannerController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\BannerController.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Controllers\\User\\BannerController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\BannerController.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Controllers\\User\\BannerController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:17:52.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\CategoryController.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Controllers\\User\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\User\\CategoryController.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Controllers\\User\\CategoryController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:17:51.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Program.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Program.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:16:41.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "BaseCore.Repository\\EFCore\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\ProductRepository.cs",
+              "RelativeToolTip": "BaseCore.Repository\\EFCore\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:16:15.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "BaseCore.Repository\\EFCore\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\OrderRepository.cs",
+              "RelativeToolTip": "BaseCore.Repository\\EFCore\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:16:12.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\IRepository.cs",
+              "RelativeDocumentMoniker": "BaseCore.Repository\\EFCore\\IRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\IRepository.cs",
+              "RelativeToolTip": "BaseCore.Repository\\EFCore\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:16:09.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "BaseCore.Repository\\EFCore\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\EFCore\\CategoryRepository.cs",
+              "RelativeToolTip": "BaseCore.Repository\\EFCore\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:16:03.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Libs\\Utils\\Utils.cs",
+              "RelativeDocumentMoniker": "BaseCore.Libs\\Utils\\Utils.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Libs\\Utils\\Utils.cs",
+              "RelativeToolTip": "BaseCore.Libs\\Utils\\Utils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:15:52.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LinqExtension.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Libs\\Utils\\LinqExtension.cs",
+              "RelativeDocumentMoniker": "BaseCore.Libs\\Utils\\LinqExtension.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Libs\\Utils\\LinqExtension.cs",
+              "RelativeToolTip": "BaseCore.Libs\\Utils\\LinqExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:15:50.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EnumHelper.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Libs\\Utils\\EnumHelper.cs",
+              "RelativeDocumentMoniker": "BaseCore.Libs\\Utils\\EnumHelper.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Libs\\Utils\\EnumHelper.cs",
+              "RelativeToolTip": "BaseCore.Libs\\Utils\\EnumHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:15:49.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FlowerContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\FlowerContext.cs",
+              "RelativeDocumentMoniker": "BaseCore.Repository\\FlowerContext.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\FlowerContext.cs",
+              "RelativeToolTip": "BaseCore.Repository\\FlowerContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:55:45.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MySqlDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\MySqlDbContext.cs",
+              "RelativeDocumentMoniker": "BaseCore.Repository\\MySqlDbContext.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.Repository\\MySqlDbContext.cs",
+              "RelativeToolTip": "BaseCore.Repository\\MySqlDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T01:15:23.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BaseCore.ApiGateway.csproj",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj",
+              "RelativeDocumentMoniker": "BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj",
+              "RelativeToolTip": "BaseCore.ApiGateway\\BaseCore.ApiGateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T01:11:35.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.AuthService\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BaseCore.AuthService\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.AuthService\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BaseCore.AuthService\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAwwJ8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:24:02.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "BaseCore.ApiGateway\\ocelot.json",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\ocelot.json",
+              "RelativeToolTip": "BaseCore.ApiGateway\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T02:23:47.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "BaseCore.ApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\Program.cs",
+              "RelativeToolTip": "BaseCore.ApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:23:43.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "BaseCore.ApiGateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\appsettings.json",
+              "RelativeToolTip": "BaseCore.ApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T02:23:45.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BaseCore.ApiGateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.ApiGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BaseCore.ApiGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T02:43:55.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.AuthService\\appsettings.json",
+              "RelativeDocumentMoniker": "BaseCore.AuthService\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.AuthService\\appsettings.json",
+              "RelativeToolTip": "BaseCore.AuthService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T02:28:40.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\Admin\\ProductController.cs",
+              "RelativeDocumentMoniker": "BaseCore.APIService\\Controllers\\Admin\\ProductController.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.APIService\\Controllers\\Admin\\ProductController.cs",
+              "RelativeToolTip": "BaseCore.APIService\\Controllers\\Admin\\ProductController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:09:55.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "BaseCore.AuthService\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\New folder\\backend\\BaseCore\\BaseCore.AuthService\\Program.cs",
+              "RelativeToolTip": "BaseCore.AuthService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:29:21.969Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 79,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
